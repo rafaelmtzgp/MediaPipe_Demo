@@ -1,0 +1,9 @@
+streamlit~=1.53.1
+mediapipe~=0.10.32
+opencv-python~=4.13.0.90
+numpy~=2.4.1
+torch
+transformers
+pillow~=12.1.0
+
+segno~=1.6.6
